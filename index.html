@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz App with Try-Catch & Random Questions</title>
+<script src="task.js"></script>
+<link rel="stylesheet"  href="style.css">
+<body>
+<h2>Quiz Application</h2>
+<section id="registerSection">
+  <h3>Register</h3>
+  <label>Name: <input type="text" id="name"></label>
+  <label>Email: <input type="email" id="email"></label>
+  <label>Age: <input type="number" id="age"></label>
+  <p id="errorMsg" class="error"></p>
+  <button onclick="registerUser()">Register</button>
+</section>
+
+<section id="quizSection" class="hidden">
+  <h3>Quiz</h3>
+  <div id="questionsContainer"></div>
+  <button onclick="submitQuiz()">Submit Answers</button>
+</section>
+<section id="resultSection" class="hidden">
+  <h3>Results</h3>
+  <p id="scoreDisplay"></p>
+  <p id="gradeDisplay"></p>
+  <p id="timeDisplay"></p>
+  <h4>JSON Data:</h4>
+  <pre id="jsonDisplay"></pre>
+</section>
+</body>
+</html>
+
